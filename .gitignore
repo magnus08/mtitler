@@ -1,0 +1,20 @@
+# Emacs backups, auto-saves, and lock files
+*~
+\#*#
+.#*
+
+# Local environment settings
+.env
+.env.*
+!.env.example
+
+# Packed Chrome extensions and signing keys
+*.crx
+*.pem
+
+# Node dependencies
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+:root {
+  color-scheme: light dark;
+  font: 1rem/1.5 "Inter", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  color: CanvasText;
+  background: Canvas;
+}
+
+main {
+  max-width: 32rem;
+  margin: clamp(2rem, 9vh, 6rem) auto;
+  padding: 0 1.5rem;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: 2rem;
+}
+
+form {
+  margin-top: 2rem;
+}
+
+label {
+  display: block;
+  margin: 1.25rem 0 0.35rem;
+  font-weight: 600;
+}
+
+input, button {
+  font: inherit;
+  padding: 0.35rem 0.75rem;
+}
+
+input {
+  box-sizing: border-box;
+  width: min(100%, 16rem);
+}
+
+output {
+  margin-inline-start: 0.5rem;
+}

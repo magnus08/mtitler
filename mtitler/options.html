@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>mtitler settings</title>
+    <link rel="stylesheet" href="options.css">
+    <script defer src="defaults.js"></script>
+    <script defer src="options.js"></script>
+  </head>
+  <body>
+    <main>
+      <h1>mtitler</h1>
+      <p>Choose the markers for this Chrome profile on this laptop.</p>
+      <form>
+        <label for="profileIcon">Profile icon</label>
+        <input id="profileIcon" type="text" dir="auto" placeholder="💼" autocomplete="off">
+        <label for="incognitoIcon">Extra icon in incognito</label>
+        <input id="incognitoIcon" type="text" dir="auto" placeholder="🕶️" autocomplete="off">
+        <p>Leave either field empty to omit that marker. To mark incognito windows, enable <strong>Allow in Incognito</strong> in the extension details.</p>
+        <p>Markers appear in the page title, so a website can read them.</p>
+        <button type="submit" disabled>Save</button>
+        <output role="status"></output>
+      </form>
+    </main>
+  </body>
+</html>

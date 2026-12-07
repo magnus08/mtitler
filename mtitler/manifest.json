@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "mtitler",
+  "version": "1.0.0",
+  "description": "Mark Chrome window titles with a profile icon and an optional incognito marker.",
+  "permissions": ["storage"],
+  "incognito": "split",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*", "file:///*"],
+      "js": ["defaults.js", "title.js"]
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
